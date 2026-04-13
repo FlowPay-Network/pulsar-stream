@@ -1,0 +1,25 @@
+{
+  "name": "pulsar-stream",
+  "version": "0.1.0",
+  "description": "Stellar/Soroban real-time streaming payments platform",
+  "private": true,
+  "scripts": {
+    "build": "pnpm build:contract && turbo run build",
+    "build:contract": "cd contracts/streaming && make build",
+    "build:contract:optimized": "cd contracts/streaming && make optimize",
+    "build:frontend": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:frontend": "cd apps/dashboard && pnpm dev",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean",
+    "test": "turbo run test",
+    "test:contract": "cd contracts/streaming && make test"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.3"
+  },
+  "packageManager": "pnpm@8.15.6",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
